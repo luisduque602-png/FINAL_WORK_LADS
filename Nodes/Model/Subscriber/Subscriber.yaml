@@ -1,0 +1,19 @@
+Name: Subscriber
+Id: g=9ab2644eef4a1b0e1af01ba8aec843bc
+Type: FolderType
+Children:
+- Name: TankLevel
+  Id: g=8ebfd750a882605d115cd55ad5d4145c
+  Type: AnalogItemType
+  DataType: Float
+  Children:
+  - Name: EURange
+    Type: RangeType
+    DataType: Range
+    Children:
+    - Name: Low
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: High
+      Type: BaseDataVariableType
+      DataType: Double

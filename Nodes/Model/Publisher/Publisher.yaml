@@ -1,0 +1,18 @@
+Name: Publisher
+Id: g=7347930ce8cf9c65f9bbed39bb69289d
+Type: FolderType
+Children:
+- Name: TankLevel
+  Type: AnalogItemType
+  DataType: Float
+  Children:
+  - Name: EURange
+    Type: RangeType
+    DataType: Range
+    Children:
+    - Name: Low
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: High
+      Type: BaseDataVariableType
+      DataType: Double

@@ -1,0 +1,18 @@
+Name: Users
+Id: g=8cdfe95c558e909385d4fe7ddc9a2655
+Type: UsersCategoryFolder
+Children:
+- Name: Engineer
+  Id: g=859d626b652c2d966c63ed96a654f183
+  Type: UserType
+  Children:
+  - Class: Reference
+    Type: HasGroup
+    Target: g=d45c9e0b24a8f7d5e67abd0e32e3bde7
+- Name: Admin
+  Id: g=c95c82b54894c3de82602c78a2e7d057
+  Type: UserType
+  Children:
+  - Class: Reference
+    Type: HasGroup
+    Target: g=fed5a88568177e03e8c0d4a5674f7ffe
